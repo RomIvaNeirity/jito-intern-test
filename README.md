@@ -26,20 +26,11 @@ HTML in production is notoriously messy. This parser is designed with a **"No-Cr
 
 - `html2json.js` — Core character-scanning engine, attribute utility, and browser playground hooks.
 - `index.html` — Interactive client playground equipped with a dynamic sample carousel switch.
-- `test_runner.js` — Back-end validation runner used to verify local file parsing compatibility.
 - `html_samples/` — Comprehensive evaluation scenarios used for automated test coverage and documentation:
   - `1_basic.html`: Standard clean layouts.
   - `2_attributes.html`: String quote variations and unquoted values.
   - `3_void_and_comments.html`: Comments and standalone break vectors.
   - `4_malformed.html`: Ultimate layout breakage simulation (verifies no-crash rule).
-- `ai_help/chatgpt_chat.txt` — Dialogue link mapping the exact engineering iterations and logic exploration.
+- `ai_help/gemini.txt` — Dialogue link mapping the exact engineering iterations and logic exploration.
 
 ---
-
-## 🔬 Local Validation Scripts
-
-To ensure consistency across environments, you can execute the integrated test framework with Node.js to read and parse the `html_samples/` directory directly from disk:
-
-```bash
-node test_runner.js
-```
